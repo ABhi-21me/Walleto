@@ -1,0 +1,66 @@
+com.walleto.app-runtime-release-0 C:\Users\Abhis\.gradle\caches\transforms-4\18213c80a9d3d7f08b8f2eb83c9431b6\transformed\runtime-release\res
+com.walleto.app-room-ktx-2.6.1-1 C:\Users\Abhis\.gradle\caches\transforms-4\1b4e8a5a80b24c79fac2d94000dfc63c\transformed\room-ktx-2.6.1\res
+com.walleto.app-runtime-saveable-release-2 C:\Users\Abhis\.gradle\caches\transforms-4\1d1893762ad4535b2d0a31dff01ae0d1\transformed\runtime-saveable-release\res
+com.walleto.app-lifecycle-viewmodel-savedstate-2.7.0-3 C:\Users\Abhis\.gradle\caches\transforms-4\20c7e5ea51e0af233f61ba2b786ab985\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.walleto.app-foundation-layout-release-4 C:\Users\Abhis\.gradle\caches\transforms-4\22ba7f2e0b64ee2dfa6dc648d75f39fd\transformed\foundation-layout-release\res
+com.walleto.app-ui-tooling-data-release-5 C:\Users\Abhis\.gradle\caches\transforms-4\26d6707ca4aa40b65c1611d58d0626c7\transformed\ui-tooling-data-release\res
+com.walleto.app-lifecycle-process-2.7.0-6 C:\Users\Abhis\.gradle\caches\transforms-4\2c0815b48cd12153ca459bd4c8d29e03\transformed\lifecycle-process-2.7.0\res
+com.walleto.app-material-icons-extended-release-7 C:\Users\Abhis\.gradle\caches\transforms-4\3033f79d7e5a6f8c558bee390e75d5ea\transformed\material-icons-extended-release\res
+com.walleto.app-customview-poolingcontainer-1.0.0-8 C:\Users\Abhis\.gradle\caches\transforms-4\33c57ede82b4f1d82201d37b469f06ed\transformed\customview-poolingcontainer-1.0.0\res
+com.walleto.app-lifecycle-viewmodel-2.7.0-9 C:\Users\Abhis\.gradle\caches\transforms-4\3a8380ca866220a05e0719c1de3e9ac0\transformed\lifecycle-viewmodel-2.7.0\res
+com.walleto.app-lifecycle-runtime-ktx-2.7.0-10 C:\Users\Abhis\.gradle\caches\transforms-4\3d41aaf7298ee0dc620cf7b752364259\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.walleto.app-ui-util-release-11 C:\Users\Abhis\.gradle\caches\transforms-4\3dacb3083d0d5facb4b76038d07515a4\transformed\ui-util-release\res
+com.walleto.app-ui-text-google-fonts-1.6.1-12 C:\Users\Abhis\.gradle\caches\transforms-4\458820f4cad6bd1c79ba9ad5c69daae7\transformed\ui-text-google-fonts-1.6.1\res
+com.walleto.app-navigation-runtime-2.7.7-13 C:\Users\Abhis\.gradle\caches\transforms-4\4e69d2503f6492a277e03e00ba2aa0c8\transformed\navigation-runtime-2.7.7\res
+com.walleto.app-ui-unit-release-14 C:\Users\Abhis\.gradle\caches\transforms-4\5098208ab213eed179c35b66f1363181\transformed\ui-unit-release\res
+com.walleto.app-material-icons-core-release-15 C:\Users\Abhis\.gradle\caches\transforms-4\5526e0ae99900f1738de70e85500156b\transformed\material-icons-core-release\res
+com.walleto.app-activity-1.8.2-16 C:\Users\Abhis\.gradle\caches\transforms-4\567d2b70eb358748af0a0b4291f9ed9f\transformed\activity-1.8.2\res
+com.walleto.app-lifecycle-viewmodel-compose-2.7.0-17 C:\Users\Abhis\.gradle\caches\transforms-4\5a7a3211d2ce38426446372b6157f704\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.walleto.app-animation-release-18 C:\Users\Abhis\.gradle\caches\transforms-4\60f5adbe32a6d177a56d0eda6bdf2265\transformed\animation-release\res
+com.walleto.app-lifecycle-livedata-2.7.0-19 C:\Users\Abhis\.gradle\caches\transforms-4\652d8bc8a4199baaf1f67aa6bdef155d\transformed\lifecycle-livedata-2.7.0\res
+com.walleto.app-lifecycle-livedata-core-ktx-2.7.0-20 C:\Users\Abhis\.gradle\caches\transforms-4\6d8b250dead8da9c839ba883c99b1e77\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.walleto.app-ui-geometry-release-21 C:\Users\Abhis\.gradle\caches\transforms-4\7395467bcc2830926bb4af0d49617644\transformed\ui-geometry-release\res
+com.walleto.app-lifecycle-livedata-core-2.7.0-22 C:\Users\Abhis\.gradle\caches\transforms-4\7852369bfc1f0a441ad4e937c03b2d46\transformed\lifecycle-livedata-core-2.7.0\res
+com.walleto.app-room-runtime-2.6.1-23 C:\Users\Abhis\.gradle\caches\transforms-4\7c6ae1db0cdd449b04d387cb1b222e3e\transformed\room-runtime-2.6.1\res
+com.walleto.app-play-services-basement-18.1.0-24 C:\Users\Abhis\.gradle\caches\transforms-4\7e5851dcd6688e56287e51c567b43ba8\transformed\play-services-basement-18.1.0\res
+com.walleto.app-navigation-runtime-ktx-2.7.7-25 C:\Users\Abhis\.gradle\caches\transforms-4\81f9cb53cddafbf055d9a356f9b846e4\transformed\navigation-runtime-ktx-2.7.7\res
+com.walleto.app-android-database-sqlcipher-4.5.4-26 C:\Users\Abhis\.gradle\caches\transforms-4\83333c4c0dff425134d7c11c14ad02c9\transformed\android-database-sqlcipher-4.5.4\res
+com.walleto.app-ui-test-manifest-1.6.1-27 C:\Users\Abhis\.gradle\caches\transforms-4\8641bd2c953cf87114230c932d0fd86e\transformed\ui-test-manifest-1.6.1\res
+com.walleto.app-ui-tooling-preview-release-28 C:\Users\Abhis\.gradle\caches\transforms-4\8910e211a37f9b3a0af592dc4932d006\transformed\ui-tooling-preview-release\res
+com.walleto.app-core-runtime-2.2.0-29 C:\Users\Abhis\.gradle\caches\transforms-4\8a31b2dada88db8f3aa0e5446898b79e\transformed\core-runtime-2.2.0\res
+com.walleto.app-lifecycle-viewmodel-ktx-2.7.0-30 C:\Users\Abhis\.gradle\caches\transforms-4\8aa9574227a82e9007afa6c16cd5ee80\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.walleto.app-material-ripple-release-31 C:\Users\Abhis\.gradle\caches\transforms-4\8c196227fb382ff23364bf848866c0be\transformed\material-ripple-release\res
+com.walleto.app-startup-runtime-1.1.1-32 C:\Users\Abhis\.gradle\caches\transforms-4\8dbdc745caf5528f1b4786f6aee83458\transformed\startup-runtime-1.1.1\res
+com.walleto.app-profileinstaller-1.3.0-33 C:\Users\Abhis\.gradle\caches\transforms-4\8e621d6eb2830ebbe793b6f7c7e4df6a\transformed\profileinstaller-1.3.0\res
+com.walleto.app-navigation-common-2.7.7-34 C:\Users\Abhis\.gradle\caches\transforms-4\9a1713ed9e72da4f537895a32cb4ec40\transformed\navigation-common-2.7.7\res
+com.walleto.app-navigation-common-ktx-2.7.7-35 C:\Users\Abhis\.gradle\caches\transforms-4\a29142ca82c46624f92153d1d9903be4\transformed\navigation-common-ktx-2.7.7\res
+com.walleto.app-coordinatorlayout-1.0.0-36 C:\Users\Abhis\.gradle\caches\transforms-4\a4356e1ac987607481dc35b82b260648\transformed\coordinatorlayout-1.0.0\res
+com.walleto.app-material3-release-37 C:\Users\Abhis\.gradle\caches\transforms-4\a78fd01cbf41585c210c207a41e14fb1\transformed\material3-release\res
+com.walleto.app-emoji2-1.3.0-38 C:\Users\Abhis\.gradle\caches\transforms-4\aa6a4d40b4f92984c3bc15d0f0f7fd6b\transformed\emoji2-1.3.0\res
+com.walleto.app-ui-text-release-39 C:\Users\Abhis\.gradle\caches\transforms-4\b00ca1856a80818adc03f814f49546e6\transformed\ui-text-release\res
+com.walleto.app-navigation-compose-2.7.7-40 C:\Users\Abhis\.gradle\caches\transforms-4\b47f5dcced83f8a78fbe103025aa1a8b\transformed\navigation-compose-2.7.7\res
+com.walleto.app-sqlite-2.4.0-41 C:\Users\Abhis\.gradle\caches\transforms-4\b5304551f5e0157ee6e92336186bcce5\transformed\sqlite-2.4.0\res
+com.walleto.app-foundation-release-42 C:\Users\Abhis\.gradle\caches\transforms-4\b88cd64167d399d411883bf1a5b30b94\transformed\foundation-release\res
+com.walleto.app-ui-graphics-release-43 C:\Users\Abhis\.gradle\caches\transforms-4\ba191d3612f952359d67e49fe1c413f5\transformed\ui-graphics-release\res
+com.walleto.app-savedstate-ktx-1.2.1-44 C:\Users\Abhis\.gradle\caches\transforms-4\bb90cc6f4687ff4b7c04669362717527\transformed\savedstate-ktx-1.2.1\res
+com.walleto.app-ui-tooling-release-45 C:\Users\Abhis\.gradle\caches\transforms-4\bed1e7755104bb0275612b1c9646357b\transformed\ui-tooling-release\res
+com.walleto.app-core-ktx-1.12.0-46 C:\Users\Abhis\.gradle\caches\transforms-4\c4e8e9de13fc62a5ac756552498c7425\transformed\core-ktx-1.12.0\res
+com.walleto.app-lifecycle-runtime-2.7.0-47 C:\Users\Abhis\.gradle\caches\transforms-4\c6d5befcf0238482b40dd7735a014757\transformed\lifecycle-runtime-2.7.0\res
+com.walleto.app-animation-core-release-48 C:\Users\Abhis\.gradle\caches\transforms-4\c7e006ff2ee958ca8921096441546bde\transformed\animation-core-release\res
+com.walleto.app-annotation-experimental-1.4.0-49 C:\Users\Abhis\.gradle\caches\transforms-4\d804dc79d994d1d17dc548d2ee298a23\transformed\annotation-experimental-1.4.0\res
+com.walleto.app-activity-compose-1.8.2-50 C:\Users\Abhis\.gradle\caches\transforms-4\e610359dd368dc102fadb5d13c192a81\transformed\activity-compose-1.8.2\res
+com.walleto.app-ui-release-51 C:\Users\Abhis\.gradle\caches\transforms-4\e7e72eff2b60895ee22952b9dd8bd9d6\transformed\ui-release\res
+com.walleto.app-core-1.12.0-52 C:\Users\Abhis\.gradle\caches\transforms-4\ed2597a9cf8c22d1f2c29bd3d5872445\transformed\core-1.12.0\res
+com.walleto.app-security-crypto-1.1.0-alpha06-53 C:\Users\Abhis\.gradle\caches\transforms-4\f356e2d614a44e8f926700e3f0aa6e62\transformed\security-crypto-1.1.0-alpha06\res
+com.walleto.app-activity-ktx-1.8.2-54 C:\Users\Abhis\.gradle\caches\transforms-4\f59f17cc6d4f6e97f6a5023c4e923c10\transformed\activity-ktx-1.8.2\res
+com.walleto.app-play-services-base-18.1.0-55 C:\Users\Abhis\.gradle\caches\transforms-4\f8532f56caeee0fdee9a7621cee86a4e\transformed\play-services-base-18.1.0\res
+com.walleto.app-sqlite-framework-2.4.0-56 C:\Users\Abhis\.gradle\caches\transforms-4\fa18e48db70552baf451e30f7cb83d27\transformed\sqlite-framework-2.4.0\res
+com.walleto.app-material-release-57 C:\Users\Abhis\.gradle\caches\transforms-4\fadd96a1f3c424b3632b406afcbd8d74\transformed\material-release\res
+com.walleto.app-savedstate-1.2.1-58 C:\Users\Abhis\.gradle\caches\transforms-4\fb85405ee2587f549033458ed1a0c332\transformed\savedstate-1.2.1\res
+com.walleto.app-pngs-59 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\build\generated\res\pngs\debug
+com.walleto.app-resValues-60 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\build\generated\res\resValues\debug
+com.walleto.app-packageDebugResources-61 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.walleto.app-packageDebugResources-62 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.walleto.app-merged_res-63 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\build\intermediates\merged_res\debug
+com.walleto.app-debug-64 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\src\debug\res
+com.walleto.app-main-65 C:\Users\Abhis\Documents\PROJECTS\PaisaGuru\Walleto Antigravity\app\src\main\res
